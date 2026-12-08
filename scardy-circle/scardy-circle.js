@@ -10,7 +10,7 @@ function setup() {
 }
 
 function draw() {
-  background(220);
+  background(30);
   moveCircle();
   circle(circleX, circleY, 30);
   

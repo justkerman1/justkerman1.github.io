@@ -8,7 +8,7 @@ function setup() {
 }
 
 function draw() {
-  background(220);
+  background(30);
   if(keyIsDown('Space')) {
     circle2X += 3;
     circle1X -= 3;
