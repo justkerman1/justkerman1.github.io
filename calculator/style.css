@@ -11,6 +11,17 @@ h3 {
     font-size: 17px;
 }
 
+canvas {
+    border-color: rgb(0, 0, 200);
+    border-radius: 5px;
+    border-style: solid;
+}
+
+.spacing {
+    color: rgb(10, 10, 10);
+    font-size: 5px;
+}
+
 .h2 {
     font-size: 20px;
     font-weight: bold;
