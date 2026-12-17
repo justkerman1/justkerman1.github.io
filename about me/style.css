@@ -1,0 +1,49 @@
+/* i want the color palet to be black backround, grey text, and 
+   blue highlights */
+body {
+    background: rgb(10, 10, 10);
+    color: rgb(140, 140, 140);
+    font-family: monospace;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+img {
+    width: 180px;
+}
+
+.card {
+    background-color: rgb(30, 30, 30);
+    max-width: 240px;
+    border-color: rgb(0, 0, 200); 
+    border-radius: 5px;
+    border-style: solid;
+    text-align: center;
+}
+
+.flexbox {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 810px;
+}
+
+.details {
+    font-size: 11px;
+}
+
+.atrabution {
+    font-size: 8px;
+}
+
+.h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.h3 {
+    font-size: 17px;
+    font-weight: bold;
+}

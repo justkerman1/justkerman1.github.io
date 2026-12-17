@@ -1,12 +1,32 @@
+/* i want the color palet to be black backround, grey text, and 
+   blue highlights */
+
 body {
     background: rgb(10, 10, 10);
-    color: rgb(240, 240, 240);
+    color: rgb(140, 140, 140);
+    font-family: monospace;
 }
-/* i want the color palet to be black backround, white text, and 
-   green and grey highlights */
-iframe {
+
+h3 {
+    font-size: 17px;
+}
+
+canvas {
+    border-color: rgb(0, 0, 200);
     border-radius: 5px;
-    border-color: rgb(0, 200, 0);
-    width: 400px;
-    height: 442px;
+    border-style: solid;
+}
+
+.highlight {
+    color: rgb(140, 140, 160);
+}
+
+.h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.h3 {
+    font-size: 17px;
+    font-weight: bold;
 }

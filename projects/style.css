@@ -1,0 +1,26 @@
+/* i want the color palet to be black backround, grey text, and 
+   blue highlights */
+body {
+    background: rgb(10, 10, 10);
+    color: rgb(140, 140, 140);
+    font-family: monospace;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+.spacing {
+    font-size: 5px;
+    color: rgb(10, 10, 10);
+}
+
+.h2 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.h3 {
+    font-size: 17px;
+    font-weight: bold;
+}
