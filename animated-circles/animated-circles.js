@@ -5,6 +5,7 @@ let swiches = 0;
 
 function setup() {
   createCanvas(400, 400);
+  textAlign(CENTER, CENTER);
 }
 
 function draw() {
@@ -23,9 +24,12 @@ function draw() {
   fill(255);
   circle(circle1X, 200, 120);
   circle(circle2X, 200, 120);
-  if(swiches >= 200 ) {
-    fill(0);
-    textAlign(CENTER, CENTER);
+  if(swiches >= 30 && keyCode !== 32) {
+    fill(50);
+    text('hold space to make them go faster', 200, 10);
+  }
+  if(swiches >= 200) {
+    fill(50);
     rect(350, 0, 1, 20);
     rect(370, 0, 1, 20);
     text('1', 360, 10);

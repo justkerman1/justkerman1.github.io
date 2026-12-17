@@ -218,7 +218,7 @@ function checkWin() {
     text("You Win!", 200, 200);
     textSize(20);
     text("Click anywhere to play again", 200, 235);
-    fill((100/255)*100);
+    fill(30);
     push();
     noStroke();
     circle(380, 380, 40);
