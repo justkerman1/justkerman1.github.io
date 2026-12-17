@@ -27,7 +27,7 @@ if(easterEggFound) {
   fill(50);
   stroke(30);
   rect(40, 160, 320, 200);
-  fill(0, 70, 0);
+  fill(0, 0, 200);
   textSize(50);
   textAlign(CENTER, CENTER);
   text('secret page!', 200, 260);

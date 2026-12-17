@@ -23,7 +23,7 @@ function draw() {
   fill(255);
   circle(circle1X, 200, 120);
   circle(circle2X, 200, 120);
-  if(swiches >= 200 && swiches < 230) {
+  if(swiches >= 200 ) {
     fill(0);
     textAlign(CENTER, CENTER);
     rect(350, 0, 1, 20);
